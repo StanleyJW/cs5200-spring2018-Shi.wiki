@@ -7,3 +7,6 @@ As a chef, he can sign in as a chef account. He can view the order that customer
 chef can send messages to customers and he can decide whether to accept the specific order that customer made. customer can send message to chef and vote for the chef.
 ### User to domain object
 chef add ingredient. Chef add recipes. Customer make payment, view the recipes and make order and select specific cuisine style as his favorite.
+
+### Domain object to domain object
+Recipe includes ingredient. Recipe is a kind of cuisine style. Ingredient is a kind of recipe and is in cuisine style. Cuisine style includes kinds of recipes and lots of ingredient.
